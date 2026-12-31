@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-31T17:57:20.193Z",
+  "updated": "2026-12-31T23:42:40.596Z",
   "avisos": [],
   "forecast": [
     {
@@ -39,7 +39,7 @@
     }
   ],
   "errors": [
-    "avisos: AEMET /api/avisos_cap/ultimoelaborado/area/esp -> HTTP 401: {\n  \"descripcion\" : \"La API Key ha expirado. Genere una nueva API Key\",\n  \"estado\" : 401\n}",
-    "forecast: AEMET /api/prediccion/especifica/municipio/diaria/35016 -> HTTP 401: {\n  \"descripcion\" : \"La API Key ha expirado. Genere una nueva API Key\",\n  \"estado\" : 401\n}"
+    "avisos: AEMET /api/avisos_cap/ultimoelaborado/area/esp -> HTTP 502: <!DOCTYPE HTML PUBLIC \"-//W3C//DTD HTML 4.01 Transitional//EN\" \"http://www.w3.org/TR/html4/loose.dtd\">\n<HTML><HEAD><META HTTP-EQUIV=\"Content-Type\" CONTENT=\"text/html; charset=UTF-8\">\n<TITLE>ERROR: The request could not be satisfied</TITLE>\n</HEAD><BODY>\n<H1>502 Bad Gateway ERROR</H1>\n<H2>The request",
+    "forecast: AEMET /api/prediccion/especifica/municipio/diaria/35016 -> HTTP 502: <!DOCTYPE HTML PUBLIC \"-//W3C//DTD HTML 4.01 Transitional//EN\" \"http://www.w3.org/TR/html4/loose.dtd\">\n<HTML><HEAD><META HTTP-EQUIV=\"Content-Type\" CONTENT=\"text/html; charset=UTF-8\">\n<TITLE>ERROR: The request could not be satisfied</TITLE>\n</HEAD><BODY>\n<H1>502 Bad Gateway ERROR</H1>\n<H2>The request"
   ]
 }
